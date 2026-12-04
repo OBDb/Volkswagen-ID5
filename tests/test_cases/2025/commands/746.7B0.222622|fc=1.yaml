@@ -2,7 +2,7 @@ command_id: 746.7B0.222622|fc=1
 test_cases:
 - expected_values:
     ID5_FRONT_LEFT_T_FLAP_ACT: 55.5
-  response: 7B00662262202226F
+  response: 7B00662262202206F
 - expected_values:
     ID5_FRONT_LEFT_T_FLAP_ACT: 93.5
   response: 7B0066226220315BB
