@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ID5_CHRGR_DUR_TOTAL: 163984
   response: 7AE076215EE00028090
+- expected_values:
+    ID5_CHRGR_DUR_TOTAL: 180944
+  response: 7AE076215EE0002C2D0

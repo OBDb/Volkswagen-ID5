@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     ID5_HTR_NOZZLE: 0
   response: '7780462194500'
+- expected_values:
+    ID5_HTR_NOZZLE: 1
+  response: '7780462194501'
+- expected_values:
+    ID5_HTR_NOZZLE: 83
+  response: '7780462194553'

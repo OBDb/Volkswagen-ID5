@@ -1,6 +1,9 @@
 command_id: 746.7B0.222612|fc=1
 test_cases:
 - expected_values:
+    ID5_HVAC_EVAP_T: 41
+  response: 7B005622612019A
+- expected_values:
     ID5_HVAC_EVAP_T: 51
   response: 7B00562261201FE
 - expected_values:
