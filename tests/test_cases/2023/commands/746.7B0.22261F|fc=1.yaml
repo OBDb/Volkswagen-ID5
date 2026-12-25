@@ -10,6 +10,9 @@ test_cases:
     ID5_RECIRC_FLAP_CMD_STEPS: 177
   response: 7B00562261F00B1
 - expected_values:
+    ID5_RECIRC_FLAP_CMD_STEPS: 189
+  response: 7B00562261F00BD
+- expected_values:
     ID5_RECIRC_FLAP_CMD_STEPS: 190
   response: 7B00562261F00BE
 - expected_values:

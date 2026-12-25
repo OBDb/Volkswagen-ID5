@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ID5_CLIMATE_RAD_FAN_CMD_DUTY: 20
   response: 7B00462260732
+- expected_values:
+    ID5_CLIMATE_RAD_FAN_CMD_DUTY: 49.6
+  response: 7B0046226077C

@@ -42,3 +42,10 @@ test_cases:
   response: |-
     77A1008622A53950217
     77A2102F0AAAAAAAAAA
+- expected_values:
+    ID5_DCDC_I: 38
+    ID5_DCDC_I_RSV: 234
+    ID5_DCDC_V_LOW: 15.3
+  response: |-
+    77A1008622A53990225
+    77A2102E9AAAAAAAAAA

@@ -15,3 +15,8 @@ test_cases:
   response: |-
     77A100D622AB5010000
     77A2100010000000000
+- expected_values:
+    ID5_RANGE_EST_CAN: 274
+  response: |-
+    77A100D622AB5011200
+    77A2100011200000000

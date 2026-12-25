@@ -4,5 +4,5 @@ test_cases:
     ID5_FRONT_LEFT_T_FLAP_ACT: 61.5
   response: 7B006622622008F7B
 - expected_values:
-    ID5_FRONT_LEFT_T_FLAP_ACT: 97
-  response: 7B00662262200C7C2
+    ID5_FRONT_LEFT_T_FLAP_ACT: 100
+  response: 7B00662262200CDC8

@@ -15,3 +15,8 @@ test_cases:
   response: |-
     7AE1008621DDA460352
     7AE210427CCCCCCCCCC
+- expected_values:
+    ID5_OBC_T_A: 30
+  response: |-
+    7AE1008621DDA460352
+    7AE210435CCCCCCCCCC

@@ -7,6 +7,9 @@ test_cases:
     ID5_HVBAT_CAP: 69.45
   response: 77A07622AB2056D0400
 - expected_values:
+    ID5_HVBAT_CAP: 70.6
+  response: 77A07622AB205840400
+- expected_values:
     ID5_HVBAT_CAP: 71.7
   response: 77A07622AB2059A0400
 - expected_values:
